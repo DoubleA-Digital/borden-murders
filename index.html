@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Borden Murders — Book Club</title>
+<meta name="description" content="Book club page for The Borden Murders: Lizzie Borden and the Trial of the Century by Sarah Miller.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#f3ecdd; --paper-2:#ebe1cc; --ink:#1f1a16; --muted:#5e544a;
+    --blood:#7a1712; --rule:#c9b99c;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--paper);color:var(--ink);
+    font:17px/1.7 "Libre Baskerville",Georgia,serif;}
+  a{color:var(--blood)}
+  .wrap{max-width:880px;margin:0 auto;padding:0 22px}
+
+  /* Masthead */
+  header{border-bottom:3px double var(--ink);padding:42px 0 28px;text-align:center}
+  .kicker{font-size:.78rem;letter-spacing:.28em;text-transform:uppercase;color:var(--muted)}
+  h1{font:900 clamp(2.6rem,8vw,4.6rem)/1.02 "Playfair Display",Georgia,serif;margin:.25em 0 .15em;letter-spacing:-.01em}
+  .sub{font-style:italic;font-size:1.1rem;margin:0}
+  .dateline{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
+    border-top:1px solid var(--ink);border-bottom:1px solid var(--ink);
+    margin-top:24px;padding:6px 2px;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase}
+
+  nav{position:sticky;top:0;z-index:5;background:var(--paper);border-bottom:1px solid var(--rule)}
+  nav ul{list-style:none;margin:0 auto;padding:10px 22px;max-width:880px;display:flex;gap:20px;flex-wrap:wrap;justify-content:center}
+  nav a{text-decoration:none;color:var(--ink);font-size:.82rem;letter-spacing:.1em;text-transform:uppercase}
+  nav a:hover{color:var(--blood)}
+
+  section{padding:54px 0 10px}
+  h2{font:700 2rem/1.15 "Playfair Display",Georgia,serif;margin:0 0 .6em;
+    display:flex;align-items:baseline;gap:14px}
+  h2 .num{font-size:.9rem;color:var(--blood);letter-spacing:.15em}
+  h3{font:700 1.2rem/1.3 "Playfair Display",Georgia,serif;margin:1.6em 0 .4em}
+  p{margin:0 0 1.1em}
+  .lede::first-letter{float:left;font:900 4.2rem/.8 "Playfair Display",serif;padding:6px 10px 0 0;color:var(--blood)}
+
+  /* Figures */
+  figure{margin:28px 0;}
+  figure img{display:block;width:100%;height:auto;border:1px solid var(--ink);
+    filter:sepia(.25) contrast(1.02);background:var(--paper-2)}
+  figcaption{font-size:.78rem;line-height:1.5;color:var(--muted);margin-top:8px;padding-left:10px;border-left:2px solid var(--blood)}
+  .cite{display:block;margin-top:3px;font-size:.72rem}
+  .split{display:grid;grid-template-columns:240px 1fr;gap:30px;align-items:start}
+  .split figure{margin:6px 0 0}
+  .pair{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+  @media (max-width:680px){.split,.pair{grid-template-columns:1fr}.split figure{max-width:300px}}
+
+  /* Timeline */
+  .timeline{list-style:none;margin:0;padding:0;border-left:2px solid var(--ink)}
+  .timeline li{position:relative;padding:0 0 18px 24px}
+  .timeline li::before{content:"";position:absolute;left:-7px;top:9px;width:12px;height:12px;background:var(--paper);border:2px solid var(--blood);border-radius:50%}
+  .timeline b{display:block;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--blood)}
+
+  /* Cards */
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+  .card{background:var(--paper-2);border:1px solid var(--rule);padding:18px 20px}
+  .card h3{margin-top:0}
+  .card p{font-size:.92rem;margin:0}
+
+  /* Quotes */
+  blockquote{margin:22px 0;padding:18px 24px;border-left:4px solid var(--blood);background:var(--paper-2);font-style:italic}
+  blockquote footer{font-style:normal;font-size:.82rem;color:var(--muted);margin-top:8px}
+  .fill{background:#fff3b0;font-style:normal;padding:0 4px;border-radius:2px}
+
+  ol.questions{padding-left:1.4em}
+  ol.questions li{margin-bottom:.8em}
+
+  /* Media */
+  .embed{position:relative;aspect-ratio:16/9;border:1px solid var(--ink);background:#000;margin:18px 0 8px}
+  .embed iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+
+  /* Works cited */
+  .works p{padding-left:2em;text-indent:-2em;margin-bottom:.9em;font-size:.92rem}
+
+  footer.site{margin-top:60px;border-top:3px double var(--ink);padding:22px 0 40px;text-align:center;font-size:.8rem;color:var(--muted)}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="kicker">Book Club Edition · Fall River, Massachusetts</div>
+    <h1>The Borden Murders</h1>
+    <p class="sub">Lizzie Borden and the Trial of the Century — by Sarah Miller</p>
+    <div class="dateline"><span>August 4, 1892</span><span>92 Second Street</span><span>Two Victims · One Suspect</span></div>
+  </div>
+</header>
+
+<nav aria-label="Sections">
+  <ul>
+    <li><a href="#book">The Book</a></li>
+    <li><a href="#case">The Case</a></li>
+    <li><a href="#people">The People</a></li>
+    <li><a href="#quotes">Quotes</a></li>
+    <li><a href="#discuss">Discuss</a></li>
+    <li><a href="#media">Song &amp; Video</a></li>
+    <li><a href="#cited">Works Cited</a></li>
+  </ul>
+</nav>
+
+<main class="wrap">
+
+  <section id="book">
+    <h2><span class="num">I.</span> About the Book</h2>
+    <div class="split">
+      <figure>
+        <img src="images/lizzie-borden-1890.jpg" alt="Black-and-white portrait of Lizzie Borden, around 1890" width="640" height="748">
+        <figcaption>Lizzie Borden, c. 1890.
+          <span class="cite">Unknown photographer. “Lizzie Borden 1890.” <i>Wikimedia Commons</i>, 1890. Public domain.</span>
+        </figcaption>
+      </figure>
+      <div>
+        <p class="lede">On a hot August morning in 1892, Andrew and Abby Borden were killed with a hatchet inside their home in Fall River, Massachusetts. Within a week, police arrested the person almost no one wanted to suspect: Andrew’s 32-year-old daughter, Lizzie, a Sunday-school teacher from a respectable family.</p>
+        <p>Sarah Miller’s <i>The Borden Murders</i> (2016) is a nonfiction account of the crime, the investigation and the trial that gripped the country. Miller relies on newspapers, inquest testimony and trial records, and lets readers weigh the evidence for themselves instead of handing them a verdict.</p>
+        <p>The book asks a question that still has no official answer: if Lizzie didn’t do it, who did?</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="case">
+    <h2><span class="num">II.</span> The Case</h2>
+    <figure>
+      <img src="images/borden-house-1892.jpg" alt="Black-and-white photograph of the narrow two-story Borden house on Second Street, 1892" width="960" height="704">
+      <figcaption>The Borden house at 92 Second Street, Fall River, 1892.
+        <span class="cite">Unknown photographer. “Borden House 92 Second St Fall River Massachusetts 1892.” <i>Wikimedia Commons</i>, 1892. Public domain.</span>
+      </figcaption>
+    </figure>
+
+    <ul class="timeline">
+      <li><b>August 3, 1892</b>The household has been ill with vomiting. A druggist later testifies that Lizzie tried to buy prussic acid, a deadly poison, that day.</li>
+      <li><b>August 4 · around 9:30 a.m.</b>Abby Borden is killed in the upstairs guest room.</li>
+      <li><b>August 4 · around 11:00 a.m.</b>Andrew Borden comes home and lies down on the sitting-room sofa. Within the hour he is dead. Lizzie calls to the maid, Bridget Sullivan: Father has been killed.</li>
+      <li><b>August 7</b>Lizzie burns a dress in the kitchen stove, saying it was stained with paint.</li>
+      <li><b>August 11</b>After a closed inquest, Lizzie is arrested for the murders.</li>
+      <li><b>June 5, 1893</b>The trial opens in New Bedford and becomes a national sensation.</li>
+      <li><b>June 20, 1893</b>After about an hour and a half of deliberation, the jury finds Lizzie not guilty.</li>
+      <li><b>June 1, 1927</b>Lizzie dies in Fall River, still shunned by much of the town. No one else was ever charged.</li>
+    </ul>
+  </section>
+
+  <section id="people">
+    <h2><span class="num">III.</span> The People</h2>
+    <div class="cards">
+      <div class="card"><h3>Lizzie Borden</h3><p>The younger daughter. Her calm manner and changing stories made her the prime suspect.</p></div>
+      <div class="card"><h3>Andrew Borden</h3><p>A wealthy and famously frugal businessman who chose to live on unfashionable Second Street.</p></div>
+      <div class="card"><h3>Abby Borden</h3><p>Lizzie’s stepmother. A quarrel over family property had left bad feelings in the house.</p></div>
+      <div class="card"><h3>Emma Borden</h3><p>Lizzie’s older sister, out of town on the day of the murders and loyal to Lizzie through the trial.</p></div>
+      <div class="card"><h3>Bridget Sullivan</h3><p>The family’s maid, who was in the house that morning and became a key witness.</p></div>
+      <div class="card"><h3>John Morse</h3><p>The girls’ uncle, who stayed the night before and had an alibi that seemed almost too detailed.</p></div>
+    </div>
+
+    <figure>
+      <img src="images/borden-house-2008.jpg" alt="Color photograph of the Borden house as it stands today, a pale two-story house with dark shutters" width="960" height="720">
+      <figcaption>The same house on Second Street in 2008, now a museum and bed-and-breakfast.
+        <span class="cite">DkEgy. “Borden House Fall River in 2008.” <i>Wikimedia Commons</i>, 7 July 2008. Public domain.</span>
+      </figcaption>
+    </figure>
+  </section>
+
+  <section id="quotes">
+    <h2><span class="num">IV.</span> Quotes from the Book</h2>
+    <blockquote>
+      <span class="fill">[Paste quote #1 from the book here]</span>
+      <footer>— Miller, p. <span class="fill">__</span> · Why it matters: <span class="fill">[one sentence]</span></footer>
+    </blockquote>
+    <blockquote>
+      <span class="fill">[Paste quote #2 from the book here]</span>
+      <footer>— Miller, p. <span class="fill">__</span> · Why it matters: <span class="fill">[one sentence]</span></footer>
+    </blockquote>
+    <blockquote>
+      <span class="fill">[Paste quote #3 from the book here]</span>
+      <footer>— Miller, p. <span class="fill">__</span> · Why it matters: <span class="fill">[one sentence]</span></footer>
+    </blockquote>
+  </section>
+
+  <section id="discuss">
+    <h2><span class="num">V.</span> Discussion Questions</h2>
+    <ol class="questions">
+      <li>Miller never says outright whether Lizzie was guilty. Why might she have made that choice? By the end, what did you believe?</li>
+      <li>The jury was all men, and many people in 1893 believed that a “respectable” woman could not commit such a crime. How did ideas about gender and class shape the verdict?</li>
+      <li>Which piece of evidence did you find most convincing: the burned dress, the poison, the hatchet head or Lizzie’s changing stories? Which was weakest?</li>
+      <li>Newspapers across the country covered the case daily. How does the press coverage compare to the way true crime is covered today?</li>
+      <li>Lizzie was found not guilty but lived the rest of her life shunned by her town. Is a reputation a kind of verdict of its own?</li>
+      <li>If you were writing a book about this case, what would you do differently from Miller?</li>
+    </ol>
+  </section>
+
+  <section id="media">
+    <h2><span class="num">VI.</span> Song &amp; Video</h2>
+
+    <h3>Soundtrack: “Bad Reputation” by Joan Jett</h3>
+    <p>Lizzie walked out of the courtroom free, but Fall River never let her forget the accusation. Joan Jett’s defiant song is about not caring what everyone says about you, which fits the woman who stayed in her hometown for 34 more years while the whole town whispered.</p>
+    <div class="embed">
+      <iframe src="https://www.youtube-nocookie.com/embed/nO6YL09T8Fw" title="Joan Jett – Bad Reputation" loading="lazy"
+        allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+    </div>
+
+    <h3>Video: “Lizzie Borden: A Real-Life Axe Murderer” — Biographics</h3>
+    <p>This 18-minute documentary retells the case, from the Borden family’s tensions to the trial, and is a good refresher before the meeting.</p>
+    <div class="embed">
+      <iframe src="https://www.youtube-nocookie.com/embed/xU5Hk-mFi9Y" title="Lizzie Borden: A Real-Life Axe Murderer – Biographics" loading="lazy"
+        allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+    </div>
+  </section>
+
+  <section id="cited" class="works">
+    <h2><span class="num">VII.</span> Works Cited</h2>
+    <p>DkEgy. “Borden House Fall River in 2008.” <i>Wikimedia Commons</i>, 7 July 2008, commons.wikimedia.org/wiki/File:Borden_House_Fall_River_in_2008.jpg. Accessed 7 Dec. 2026.</p>
+    <p>Jett, Joan. “Bad Reputation - Joan Jett (Official Music Video) [Remastered HD].” <i>YouTube</i>, uploaded by Joan Jett and the Blackhearts, 26 Feb. 2010, www.youtube.com/watch?v=nO6YL09T8Fw.</p>
+    <p>“Lizzie Borden: A Real-Life Axe Murderer.” <i>YouTube</i>, uploaded by Biographics, 5 Oct. 2018, www.youtube.com/watch?v=xU5Hk-mFi9Y.</p>
+    <p>Miller, Sarah. <i>The Borden Murders: Lizzie Borden and the Trial of the Century</i>. Schwartz &amp; Wade Books, 2016.</p>
+    <p>Unknown photographer. “Borden House 92 Second St Fall River Massachusetts 1892.” <i>Wikimedia Commons</i>, 1892, commons.wikimedia.org/wiki/File:Borden_House_92_Second_St_Fall_River_Massachusetts_1892.jpg. Accessed 7 Dec. 2026.</p>
+    <p>Unknown photographer. “Lizzie Borden 1890.” <i>Wikimedia Commons</i>, 1890, commons.wikimedia.org/wiki/File:Lizzie_Borden_1890.jpg. Accessed 7 Dec. 2026.</p>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">Book club page for <i>The Borden Murders</i> by Sarah Miller · Photos are public domain via Wikimedia Commons</div>
+</footer>
+
+</body>
+</html>
