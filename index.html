@@ -71,7 +71,7 @@
   .facts span{font:.78rem var(--type);letter-spacing:.12em;text-transform:uppercase;border:1px solid rgba(239,230,210,.35);padding:6px 10px;color:#d9cdb4}
   @keyframes fade{to{opacity:1}}
   .stamp{position:absolute;top:-18px;right:-26px;font:900 1.35rem/1 var(--display);letter-spacing:.14em;color:var(--blood-hi);
-    border:4px double var(--blood-hi);padding:8px 14px;transform:rotate(12deg);mix-blend-mode:screen;
+    border:4px double var(--blood-hi);padding:8px 14px;transform:rotate(12deg);z-index:3;background:rgba(18,16,13,.55);
     opacity:0;animation:slam .45s cubic-bezier(.3,1.6,.6,1) 2.9s forwards;}
   @keyframes slam{from{opacity:0;transform:rotate(12deg) scale(2.6)}to{opacity:.9;transform:rotate(12deg) scale(1)}}
   .scroll-cue{position:absolute;bottom:22px;left:50%;transform:translateX(-50%);font:.75rem var(--type);letter-spacing:.3em;color:#9c907b;
